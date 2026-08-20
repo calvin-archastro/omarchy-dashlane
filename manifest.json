@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "calvin.dashlane",
+  "name": "Dashlane",
+  "version": "1.0.0",
+  "author": "Calvin",
+  "license": "MIT",
+  "description": "Search and copy Dashlane logins from the Omarchy bar via the official CLI",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Dashlane",
+    "description": "Search vault logins and copy passwords. Left click opens the picker; right click opens the web app.",
+    "category": "Security",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
