@@ -11,7 +11,7 @@ written to disk by this plugin.
 
 ```bash
 omarchy plugin add https://github.com/calvin-archastro/omarchy-dashlane.git --enable
-omarchy bar move calvin.dashlane --section right
+omarchy bar move cgrunewald.dashlane --section right
 ```
 
 Then install and sign in to the CLI if you have not already:
@@ -23,6 +23,24 @@ dcli sync
 ```
 
 `dcli` must be on your `PATH` or at `~/.local/bin/dcli`.
+
+## Remove
+
+```bash
+omarchy plugin disable cgrunewald.dashlane
+omarchy plugin remove cgrunewald.dashlane
+```
+
+That drops the bar widget and deletes the plugin checkout. Cached search
+metadata (no passwords) lives in `~/.cache/omarchy/dashlane/` and can be
+removed by hand if you want it gone too:
+
+```bash
+rm -rf ~/.cache/omarchy/dashlane
+```
+
+This plugin does not change Omarchy or Dashlane system config on install or
+remove.
 
 ## Use
 

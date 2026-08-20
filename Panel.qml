@@ -9,8 +9,8 @@ import "Model.js" as Model
 
 Panel {
   id: root
-  moduleName: "calvin.dashlane"
-  ipcTarget: "calvin.dashlane"
+  moduleName: "cgrunewald.dashlane"
+  ipcTarget: "cgrunewald.dashlane"
   manageIpc: false
 
   property string focusSection: "setup"
