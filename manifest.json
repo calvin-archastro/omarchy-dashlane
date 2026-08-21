@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "cgrunewald.dashlane",
   "name": "Dashlane",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Calvin",
   "license": "MIT",
   "description": "Search and copy Dashlane logins from the Omarchy bar via the official CLI",

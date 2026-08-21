@@ -37,7 +37,6 @@ Panel {
     if (!vault.installed) return "Install the Dashlane CLI"
     if (!vault.loggedIn) return "Sign in with dcli sync"
     if (vault.locked) return "Vault locked"
-    if (vault.account) return vault.account
     return "Unlocked"
   }
 
@@ -288,6 +287,7 @@ Panel {
             visible: vault.actionStatus !== "" || vault.lastError !== ""
             width: parent.width
             text: vault.actionStatus !== "" ? vault.actionStatus : vault.lastError
+            textFormat: Text.PlainText
             color: vault.lastError !== "" && vault.actionStatus === "" ? root.urgent : root.dim
             font.family: root.fontFamily
             font.pixelSize: Style.font.bodySmall
@@ -638,6 +638,7 @@ Panel {
         Text {
           Layout.fillWidth: true
           text: loginRow.titleText
+          textFormat: Text.PlainText
           color: root.foreground
           font.family: root.fontFamily
           font.pixelSize: Style.font.body
@@ -647,6 +648,7 @@ Panel {
         Text {
           Layout.fillWidth: true
           text: Model.itemMeta(loginRow.item)
+          textFormat: Text.PlainText
           color: root.dim
           font.family: root.fontFamily
           font.pixelSize: Style.font.caption
